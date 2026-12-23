@@ -132,3 +132,33 @@ a.work-card { display:block; background:#fff; overflow:hidden; box-shadow:0 0 0 
   .project-hero h1 { font-size:clamp(26px, 7.2vw, 32px); text-wrap:balance; }
   body.nav-open { overflow:hidden; }
 }
+
+/* 方案 A：深海軍藍 */
+.proof {
+  background:
+    linear-gradient(rgba(38,216,235,.07) 1px, transparent 1px) 0 0 / 48px 48px,
+    linear-gradient(90deg, rgba(38,216,235,.07) 1px, transparent 1px) 0 0 / 48px 48px,
+    #0e1b2e;
+  color: #f4f7fb;
+}
+.proof .section-number { color: #26d8eb; }
+.proof-stats { gap: 16px; }
+.proof-stats div {
+  border-top: 1px solid rgba(38,216,235,.55);
+  background: rgba(255,255,255,.03);
+  padding: 18px 18px 20px;
+}
+.proof-stats strong { color: #ffffff; }
+.proof-stats span { color: #c5d0da; }
+.award { border-color: rgba(38,216,235,.45); }
+.award span, .award i { color: #b7c6d5; }
+.award b { color: #fff; }
+.proof-note { color: #d5dee6; }
+.contact h2 em { color: #26d8eb; }
+.hero-visual .visual-label { color: #26d8eb; }
+.hero-visual .visual-line { background: #26d8eb; }
+.service-item:hover { color: #26d8eb; }
+
+@media (max-width:760px) {
+  .proof-stats { gap: 30px; }
+}
