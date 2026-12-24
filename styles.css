@@ -171,7 +171,8 @@ a.work-card { display:block; background:#fff; overflow:hidden; box-shadow:0 0 0 
 .contact h2 em { color: #fff4ec; }
 
 @media (max-width: 760px) {
-  .contact {
+  .contact,
+  .project-cta {
     background: linear-gradient(155deg, #c9503a 0 72%, #4b3a8f 72%);
   }
 }
