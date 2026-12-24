@@ -162,3 +162,16 @@ a.work-card { display:block; background:#fff; overflow:hidden; box-shadow:0 0 0 
 @media (max-width:760px) {
   .proof-stats { gap: 30px; }
 }
+
+/* 合作洽談區提案 A：柔和暖色 */
+.contact,
+.project-cta {
+  background: linear-gradient(130deg, #c9503a 0 63%, #4b3a8f 63%);
+}
+.contact h2 em { color: #fff4ec; }
+
+@media (max-width: 760px) {
+  .contact {
+    background: linear-gradient(155deg, #c9503a 0 72%, #4b3a8f 72%);
+  }
+}
